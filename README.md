@@ -2,7 +2,7 @@
 
 ## What is it for
 
-Ubuntu is a great Linux distribution being used on servers and desktops. Unfortunately, there are are some flaws that make Ubuntu usage uncomfortable. I want to gather known issues and solutions here. Most of the flows relate to desktop usage. Original goal is a tiny notebook for myself, but you are encouraged to send PRs with precious problems/solutions.
+Ubuntu is a great Linux distribution being used on servers and desktops. Unfortunately, there are are some flaws that make Ubuntu usage uncomfortable. I want to gather known issues and solutions here. Most of the flaws relate to desktop usage. Original goal is a tiny notebook for myself, but you are encouraged to send PRs with precious problems/solutions.
 
 ## Open Issues
 
